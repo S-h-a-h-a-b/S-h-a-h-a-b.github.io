@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shahab Ur Rehman — Creative Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="noise-overlay"></div>
+<div class="custom-cursor" id="cursor"></div>
+
+<div id="loader"><div class="loader-text">Shahab Ur Rehman</div></div>
+
+<div id="main">
+
+<nav id="nav">
+  <a href="#" class="nav-logo hoverable">Shahab Ur Rehman</a>
+  <div class="nav-links">
+    <a href="#work" class="nav-link">Work</a>
+    <a href="#about" class="nav-link">About</a>
+    <a href="#contact" class="nav-link">Contact</a>
+  </div>
+  <div class="nav-right">
+    <a href="resume.pdf" target="_blank" class="nav-resume-btn hoverable">Resume</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div id="mobile-menu">
+  <a href="#work" onclick="closeMobileMenu()">Work</a>
+  <a href="#about" onclick="closeMobileMenu()">About</a>
+  <a href="#contact" onclick="closeMobileMenu()">Contact</a>
+  <a href="resume.pdf" target="_blank" onclick="closeMobileMenu()">Resume</a>
+</div>
+
+<section id="hero" class="grid-bg">
+  <canvas id="smoke-canvas"></canvas>
+  <div class="hero-center" id="hero-center">
+    <div class="hero-subtitle-badge">
+      <span class="dot"></span>
+      <span id="typewriter"></span><span class="typewriter-cursor">|</span>
+    </div>
+    <h1 class="hero-title" id="hero-left">
+      <span class="line1" id="hero-line1"></span>
+      <span class="line2" id="hero-line2"></span>
+    </h1>
+    <p class="hero-desc">Building web apps, mobile apps, games, and machine learning models — turning ideas into polished, functional experiences across platforms.</p>
+    <div class="hero-cta">
+      <a href="#work" class="btn-primary hoverable">
+        <span>View Projects</span>
+        <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+      </a>
+      <a href="#contact" class="btn-outline hoverable">Get in Touch</a>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="section-bg-text">PROJECTS</div>
+  <div style="position:relative;z-index:1;">
+    <h2 class="section-title reveal">My <span class="gradient-text">Work</span></h2>
+    <div class="projects">
+
+      <div class="project-card reveal hoverable" data-project="0">
+        <div class="project-img-wrap"><img class="project-img" src="images/Ruyah.png" alt="Ru'yah"></div>
+        <div class="project-info">
+          <span class="project-label">E-Commerce Website</span>
+          <div class="project-num">01</div>
+          <h3 class="project-title">Ru'yah</h3>
+          <p class="project-desc">A premium e-commerce platform for men's jewelry featuring a dark-mode luxury interface, secure payments, and an admin dashboard.</p>
+          <div class="project-tags"><span class="project-tag">HTML</span><span class="project-tag">CSS</span><span class="project-tag">JavaScript</span><span class="project-tag">Node.js</span><span class="project-tag">Express.js</span><span class="project-tag">MongoDB</span><span class="project-tag">Stripe</span><span class="project-tag">Passport.js</span><span class="project-tag">Three.js</span></div>
+          <span class="project-cta">View Project <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg></span>
+        </div>
+      </div>
+
+      <div class="project-card reveal hoverable" data-project="1">
+        <div class="project-img-wrap"><img class="project-img" src="images/AutoValuate.png" alt="AutoValuate"></div>
+        <div class="project-info">
+          <span class="project-label">Machine Learning Model</span>
+          <div class="project-num">02</div>
+          <h3 class="project-title">AutoValuate</h3>
+          <p class="project-desc">A machine learning system that classifies vehicle size, predicts market price, and estimates fuel efficiency using ensemble methods.</p>
+          <div class="project-tags"><span class="project-tag">Python</span><span class="project-tag">Scikit-learn</span><span class="project-tag">Pandas</span><span class="project-tag">Gradio</span><span class="project-tag">Random Forest</span></div>
+          <span class="project-cta">View Project <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg></span>
+        </div>
+      </div>
+
+      <div class="project-card reveal hoverable" data-project="2">
+        <div class="project-img-wrap"><img class="project-img" src="images/fitcheck.png" alt="FitCheck"></div>
+        <div class="project-info">
+          <span class="project-label">Mobile App</span>
+          <div class="project-num">03</div>
+          <h3 class="project-title">FitCheck</h3>
+          <p class="project-desc">A fashion shopping app designed in Figma and built in Android Studio with a modern UI, favorites system, and multi-user support.</p>
+          <div class="project-tags"><span class="project-tag">Java</span><span class="project-tag">Android Studio</span><span class="project-tag">Figma</span><span class="project-tag">XML</span><span class="project-tag">DataStore</span></div>
+          <span class="project-cta">View Project <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg></span>
+        </div>
+      </div>
+
+      <div class="project-card reveal hoverable" data-project="3">
+        <div class="project-img-wrap"><img class="project-img" src="images/mapify.png" alt="Mapify"></div>
+        <div class="project-info">
+          <span class="project-label">Web App</span>
+          <div class="project-num">04</div>
+          <h3 class="project-title">Mapify</h3>
+          <p class="project-desc">A travel discovery web application with secure authentication, interactive destination browsing, and responsive multi-device design.</p>
+          <div class="project-tags"><span class="project-tag">HTML</span><span class="project-tag">CSS</span><span class="project-tag">JavaScript</span><span class="project-tag">Node.js</span><span class="project-tag">Express.js</span><span class="project-tag">MongoDB</span><span class="project-tag">JWT</span></div>
+          <span class="project-cta">View Project <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg></span>
+        </div>
+      </div>
+
+      <div class="project-card reveal hoverable" data-project="4">
+        <div class="project-img-wrap"><img class="project-img" src="images/sling smash.png" alt="Sling Smash"></div>
+        <div class="project-info">
+          <span class="project-label">Game</span>
+          <div class="project-num">05</div>
+          <h3 class="project-title">Sling Smash</h3>
+          <p class="project-desc">A 2D physics-based puzzle game built in Unity featuring slingshot mechanics, trajectory prediction, and explosive chain reactions.</p>
+          <div class="project-tags"><span class="project-tag">Unity</span><span class="project-tag">C#</span></div>
+          <span class="project-cta">View Project <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg></span>
+        </div>
+      </div>
+
+      <div class="project-card reveal hoverable" data-project="5">
+        <div class="project-img-wrap"><img class="project-img" src="images/CineVault.png" alt="CineVault"></div>
+        <div class="project-info">
+          <span class="project-label">Desktop App</span>
+          <div class="project-num">06</div>
+          <h3 class="project-title">CineVault</h3>
+          <p class="project-desc">A movie database desktop application built with Python and Tkinter, powered by the TMDB API with search, trending, and favorites features.</p>
+          <div class="project-tags"><span class="project-tag">Python</span><span class="project-tag">Tkinter</span><span class="project-tag">ttkbootstrap</span><span class="project-tag">TMDB API</span></div>
+          <span class="project-cta">View Project <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg></span>
+        </div>
+      </div>
+
+      <div class="project-card reveal hoverable" data-project="6">
+        <div class="project-img-wrap"><img class="project-img" src="images/A Journey through Nature.png" alt="A Journey through Nature"></div>
+        <div class="project-info">
+          <span class="project-label">Game</span>
+          <div class="project-num">07</div>
+          <h3 class="project-title">A Journey through Nature</h3>
+          <p class="project-desc">A 2D pixelated narrative adventure game built in Bitsy, featuring interactive storytelling with multiple characters and environments.</p>
+          <div class="project-tags"><span class="project-tag">Bitsy</span></div>
+          <span class="project-cta">View Project <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg></span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="about-brace">{</div>
+  <div class="about-grid reveal">
+    <div class="about-left">
+      <div class="about-photo-wrap">
+        <img src="images/Me.png" alt="Shahab Ur Rehman">
+        <div class="about-photo-overlay"></div>
+        <div class="about-photo-border"></div>
+      </div>
+      <div class="skill-bars">
+        <div class="skill-bar-item">
+          <div class="skill-bar-header"><span>JavaScript</span><span>90%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="--fill-width:90%"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-header"><span>Python</span><span>85%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="--fill-width:85%"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-header"><span>HTML / CSS</span><span>95%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="--fill-width:95%"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-header"><span>Java</span><span>75%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="--fill-width:75%"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-header"><span>C#</span><span>70%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="--fill-width:70%"></div></div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <span class="about-badge">About Me</span>
+      <h2 class="about-title">Building across<br><span class="gradient-text">platforms</span> &amp; technologies</h2>
+      <div class="about-text">
+        <p>I'm Shahab Ur Rehman — a developer and designer who loves building things across the full stack, from web apps and mobile apps to games and machine learning models.</p>
+        <p>My philosophy is simple: great work isn't just about writing code — it's about crafting experiences that are functional, polished, and meaningful. Every project is an opportunity to learn something new and push creative boundaries.</p>
+        <p>I work across a wide range of technologies including JavaScript, Python, C#, and Java — building everything from e-commerce platforms and travel apps to physics-based games and ML prediction systems.</p>
+      </div>
+      <div class="skill-bars skill-bars-mobile" style="display:none;">
+        <div class="skill-bar-item">
+          <div class="skill-bar-header"><span>JavaScript</span><span>90%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="--fill-width:90%"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-header"><span>Python</span><span>85%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="--fill-width:85%"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-header"><span>HTML / CSS</span><span>95%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="--fill-width:95%"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-header"><span>Java</span><span>75%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="--fill-width:75%"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-header"><span>C#</span><span>70%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="--fill-width:70%"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="marquee-section">
+    <div class="marquee-row">
+      <div class="marquee-inner left">
+        <span>HTML</span><span class="marquee-diamond">◆</span><span>CSS</span><span class="marquee-diamond">◆</span><span>JavaScript</span><span class="marquee-diamond">◆</span><span>Python</span><span class="marquee-diamond">◆</span><span>Node.js</span><span class="marquee-diamond">◆</span><span>Express.js</span><span class="marquee-diamond">◆</span><span>MongoDB</span><span class="marquee-diamond">◆</span><span>C#</span><span class="marquee-diamond">◆</span><span>Unity</span><span class="marquee-diamond">◆</span><span>Java</span><span class="marquee-diamond">◆</span><span>Figma</span><span class="marquee-diamond">◆</span>
+        <span>HTML</span><span class="marquee-diamond">◆</span><span>CSS</span><span class="marquee-diamond">◆</span><span>JavaScript</span><span class="marquee-diamond">◆</span><span>Python</span><span class="marquee-diamond">◆</span><span>Node.js</span><span class="marquee-diamond">◆</span><span>Express.js</span><span class="marquee-diamond">◆</span><span>MongoDB</span><span class="marquee-diamond">◆</span><span>C#</span><span class="marquee-diamond">◆</span><span>Unity</span><span class="marquee-diamond">◆</span><span>Java</span><span class="marquee-diamond">◆</span><span>Figma</span><span class="marquee-diamond">◆</span>
+      </div>
+    </div>
+    <div class="marquee-row">
+      <div class="marquee-inner right">
+        <span>Android Studio</span><span class="marquee-diamond">◆</span><span>Tkinter</span><span class="marquee-diamond">◆</span><span>Stripe</span><span class="marquee-diamond">◆</span><span>Three.js</span><span class="marquee-diamond">◆</span><span>Scikit-learn</span><span class="marquee-diamond">◆</span><span>Bitsy</span><span class="marquee-diamond">◆</span><span>Gradio</span><span class="marquee-diamond">◆</span><span>JWT</span><span class="marquee-diamond">◆</span><span>Pandas</span><span class="marquee-diamond">◆</span><span>ttkbootstrap</span><span class="marquee-diamond">◆</span>
+        <span>Android Studio</span><span class="marquee-diamond">◆</span><span>Tkinter</span><span class="marquee-diamond">◆</span><span>Stripe</span><span class="marquee-diamond">◆</span><span>Three.js</span><span class="marquee-diamond">◆</span><span>Scikit-learn</span><span class="marquee-diamond">◆</span><span>Bitsy</span><span class="marquee-diamond">◆</span><span>Gradio</span><span class="marquee-diamond">◆</span><span>JWT</span><span class="marquee-diamond">◆</span><span>Pandas</span><span class="marquee-diamond">◆</span><span>ttkbootstrap</span><span class="marquee-diamond">◆</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="contact-bg-text">SR</div>
+  <div class="reveal">
+    <h2 class="contact-title">Let's Work <span class="stroke-text">Together</span></h2>
+    <p class="contact-sub">Have a project in mind? Let's create something extraordinary.</p>
+    <div class="contact-links">
+      <a href="mailto:sxhxb18@gmail.com" class="contact-card hoverable">
+        <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
+        <span>Email</span>
+      </a>
+      <a href="https://github.com/S-h-a-h-a-b" target="_blank" class="contact-card hoverable">
+        <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+        <span>GitHub</span>
+      </a>
+      <a href="https://www.linkedin.com/in/shahab-ur-rehman-2b08a81b0" target="_blank" class="contact-card hoverable">
+        <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        <span>LinkedIn</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Designed &amp; Built by Shahab Ur Rehman <svg width="12" height="12" viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg> &copy; 2025</p>
+</footer>
+
+</div>
+
+<div id="modal-backdrop">
+  <div class="modal-bg" id="modal-bg"></div>
+  <div class="modal-box" id="modal-box">
+    <button class="modal-close hoverable" onclick="closeModal()">
+      <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+    </button>
+    <div class="modal-hero">
+      <img id="modal-img" src="" alt="">
+      <div class="modal-hero-overlay"></div>
+      <div class="modal-num" id="modal-num"></div>
+    </div>
+    <div class="modal-content">
+      <span class="modal-label" id="modal-label"></span>
+      <h2 class="modal-title" id="modal-title"></h2>
+      <p class="modal-desc" id="modal-desc"></p>
+      <div class="modal-tags" id="modal-tags"></div>
+      <div class="modal-details">
+        <div><h3>About the Project</h3><p id="modal-about"></p></div>
+        <div><h3>Key Features</h3><ul class="modal-features" id="modal-features"></ul></div>
+      </div>
+      <div class="modal-video-section">
+        <h3>Project Demo</h3>
+        <div id="modal-video"></div>
+      </div>
+      <div class="modal-actions" id="modal-actions"></div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
