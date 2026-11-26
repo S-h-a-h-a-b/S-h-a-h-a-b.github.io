@@ -651,6 +651,14 @@ footer svg { color: var(--primary); fill: var(--primary); }
   margin-bottom: 16px;
   color: var(--foreground);
 }
+.modal-video-frame {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16/9;
+  height: auto;
+  border: 0;
+  border-radius: 12px;
+}
 .video-placeholder {
   width: 100%;
   aspect-ratio: 16/9;

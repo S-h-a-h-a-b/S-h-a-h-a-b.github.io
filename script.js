@@ -1,6 +1,16 @@
 const PROJECTS = [
   {
-    num:"01", title:"Ru'yah",
+    num:"01", title:"ExploreX",
+    image:"images/Explore X.png",
+    video:"dkSdYskvEuM",
+    label:"AI Travel Web App",
+    desc:"An AI-powered travel platform for hotel guests featuring an interactive 3D globe, personalised AI itineraries, live weather, and trip booking management.",
+    tech:["HTML","CSS","JavaScript","Three.js","Node.js","Express.js","MongoDB","Stripe","OpenWeather API","Figma"],
+    details:"ExploreX is a full stack travel web application built to improve the experience of tourists staying in hotels. Travellers can discover real destinations, take guided virtual tours, check live weather, book experiences, and meet other travellers on the platform. It was designed and built by a team of five within the 14 weeks of the Creative Incubator module. I worked as the front-end developer and turned the high fidelity Figma designs into a fully functional interface connected to the Node.js and MongoDB back end. The final product has 16 HTML pages and around 3600 lines of vanilla JavaScript across 11 modules. I also wrote a reusable SDK module that wraps every API call, which handles tokens, authorisation headers, and error handling for all other pages.",
+    features:["Interactive 3D globe built with Three.js, using bump and specular maps, mouse rotation, and smooth camera movement to the selected country","AI recommendations and country details shown in a side panel when a country is clicked","Places page with search, category filters, sorting by distance, and geolocation","Trip and booking management with date conflict checking and a cancellation confirmation modal","AI day itinerary planner with Unsplash photos, gated behind the Max subscription plan","Live weather forecasts from the OpenWeather API","Stripe checkout, a points rewards system, live chat, and a favourites list"]
+  },
+  {
+    num:"02", title:"Ru'yah",
     image:"images/Ruyah.png",
     video:"nJkQiAmMKXc",
     label:"E-Commerce Website",
@@ -10,7 +20,7 @@ const PROJECTS = [
     features:["WebGL fluid gradient animations using Three.js and custom GLSL shaders","Secure authentication with Passport.js (local + Google OAuth 2.0)","Stripe payment integration with server-side price calculation","Admin dashboard with role-based access control (RBAC)","Persistent shopping cart synced with user database","Responsive mobile-first design with hamburger navigation","Password hashing with bcryptjs and session management via connect-mongo"]
   },
   {
-    num:"02", title:"AutoValuate",
+    num:"03", title:"AutoValuate",
     image:"images/AutoValuate.png",
     video:"U6AsQDsnx9k",
     label:"Machine Learning Model",
@@ -20,7 +30,7 @@ const PROJECTS = [
     features:["Cascading prediction pipeline: size → price → fuel efficiency","Random Forest achieving 85–90% accuracy for vehicle size classification","Price prediction with R² > 0.85 and MAE ~$3,500","Interactive Gradio web interface for real-time predictions","Comprehensive data preprocessing with median/mode imputation and StandardScaler","Feature importance analysis showing Engine HP, Cylinders, and Year as top predictors"]
   },
   {
-    num:"03", title:"FitCheck",
+    num:"04", title:"FitCheck",
     image:"images/fitcheck.png",
     video:"wMJ7NLvpFvE",
     label:"Mobile App",
@@ -30,7 +40,7 @@ const PROJECTS = [
     features:["Designed in Figma with a modern, visually appealing interface","Bottom navigation with Home, Search, Favorites, and Profile pages","Real-time favorites system with instant cross-screen updates","Multi-user support with individual favorite collections via DataStore","Android Navigation Component with fragment-based smooth transitions","Horizontally scrollable Trending and Recommended product sections"]
   },
   {
-    num:"04", title:"Mapify",
+    num:"05", title:"Mapify",
     image:"images/mapify.png",
     video:"FqbRL3pGPMk",
     label:"Web App",
@@ -40,7 +50,7 @@ const PROJECTS = [
     features:["Secure JWT-based authentication with bcrypt.js password hashing","Mobile-first responsive design with CSS media queries","Dynamic navigation that adapts based on user authentication state","MongoDB backend with flexible schema for user account management","Lazy-loaded images and optimized file sizes for fast performance","Peer-tested accessibility improvements including alt text and color contrast"]
   },
   {
-    num:"05", title:"Sling Smash",
+    num:"06", title:"Sling Smash",
     image:"images/sling smash.png",
     video:"4dGb6D4PQzs",
     label:"Game",
@@ -50,7 +60,7 @@ const PROJECTS = [
     features:["Slingshot mechanics with SpringJoint2D for authentic elastic physics","Real-time trajectory prediction system with dynamic visual dots","Explosive barrel chain reactions using OverlapCircleAll detection","Smooth camera controls with dynamic zoom for key moments","Object-pooling system for optimized runtime performance","Iterative level design refined through peer playtesting and feedback"]
   },
   {
-    num:"06", title:"CineVault",
+    num:"07", title:"CineVault",
     image:"images/CineVault.png",
     video:"WLE3sydiXF8",
     label:"Desktop App",
@@ -60,7 +70,7 @@ const PROJECTS = [
     features:["Movie search with filters for title, year, and genre","Daily and weekly trending movies from TMDB API","Persistent favorites system with poster thumbnails","Modern GUI styled with ttkbootstrap","Multi-threaded API calls for responsive user experience","Detailed movie views with posters and comprehensive information"]
   },
   {
-    num:"07", title:"A Journey through Nature",
+    num:"08", title:"A Journey through Nature",
     image:"images/A Journey through Nature.png",
     video:"ZfVqn8BdG24",
     label:"Game",
@@ -245,7 +255,7 @@ function openModal(idx) {
   document.getElementById('modal-features').innerHTML = p.features.map(f=>`<li>${f}</li>`).join('');
   
   document.getElementById('modal-video').innerHTML = p.video
-    ? `<iframe width="100%" height="400" src="https://www.youtube.com/embed/${p.video}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="border-radius:12px;"></iframe>`
+    ? `<iframe class="modal-video-frame" src="https://www.youtube.com/embed/${p.video}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`
     : `<div class="video-placeholder"><svg width="48" height="48" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><polygon points="5 3 19 12 5 21 5 3"/></svg><p>Project video coming soon</p></div>`;
   let actions = '';
   if(p.liveUrl) actions += `<a href="${p.liveUrl}" target="_blank" class="btn-primary hoverable"><svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6m0 0v6m0-6L10 14"/></svg> Live Demo</a>`;
